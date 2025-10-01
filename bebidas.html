@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bebidas</title>
+</head>
+<body>
+
+<div class="cardContainers">
+    <div class="card">
+        <img class="cardImg" src="imgs/bebidas/coca.jpg" alt="coca" />
+        <h1>Coca 2l</h1>
+    </div>
+
+    <div class="card">
+        <img class="cardImg" src="imgs/bebidas/coca_zero.jpg" alt="coca_zero" />
+        <h1>Coca Zero 2l</h1>
+    </div>
+
+    <div class="card">
+        <img class="cardImg" src="imgs/bebidas/fanta_caju.jpg" alt="fanta_caju" />
+        <h1>Fanta Caju 2l</h1>
+    </div>
+
+    <div class="card">
+        <img class="cardImg" src="imgs/bebidas/fanta_limao.jpg" alt="fanta_limao" />
+        <h1>Fanta Limão 2l</h1>
+    </div>
+
+    <div class="card">
+        <img class="cardImg" src="imgs/bebidas/guarana.jpg" alt="guarana" />
+        <h1>Guaraná 2l</h1>
+    </div>
+
+    <div class="card">
+        <img class="cardImg" src="imgs/bebidas/cajuina.jpg" alt="cajuina" />
+        <h1>Cajuina 2l</h1>
+    </div>
+</div>
+
+</body>
+</html>
+
+<style>
+
+body {
+    background-color: #f0f8ff; /* subtle background */
+    overflow-y: hidden;
+}
+
+.cardContainers {
+    display: flex;
+    justify-content: center; /* center the card container */
+    padding: 20px;
+    background-color: #f0f8ff; /* subtle background */
+    min-height: 100vh; /* full height */
+    box-sizing: border-box;
+}
+
+.card {
+    background: white;
+    width: 220px;
+    height: 300px;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-left: 25px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+}
+
+.cardImg {
+    width: 100%;
+    height: 70%;
+    object-fit: cover;
+    border-bottom: 1px solid #ddd;
+}
+
+.card h1 {
+    margin: 15px 0 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.5rem;
+    color: #333;
+    text-align: center;
+    user-select: none;
+}
+
+</style>
